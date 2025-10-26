@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New User</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      outline: none;
+      box-sizing: border-box;
+    }
+
+  
+
+    .main {
+      background-color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .block {
+      display: flex;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    .firstpart img {
+      width: 600px;
+      height: auto;
+    }
+
+    .register {
+      padding:20px;
+      width: 400px;
+    }
+
+    .register label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .register input,
+    .register textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 2px solid grey
+      
+      
+    }
+
+    .register input[type="radio"],
+    .register input[type="checkbox"] {
+      width: auto;
+      margin-right: 5px;
+    }
+
+    .register h2 {
+      margin-bottom: 15px;
+      text-align: center;
+    }
+   .l{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    vertical-align: middle;
+    }
+    .l > input{
+        margin-top: 10px;
+        vertical-align: middle;
+    }
+    .terms{
+    padding-top: 10px;
+    }
+    .but{
+        display: flex;
+        padding-top: 20px;
+        justify-content: center;
+        align-items: center;
+        
+        margin-top: 5px;
+        column-gap: 20px;
+        }
+  button {
+  flex: 1; 
+  padding: 10px;
+  border: none;
+  border-radius: 25px;
+  background-color: #007bff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+   
+
+
+
+
+  </style>
+</head>
+<body>
+  <div class="main">
+    <div class="block">
+      <div class="firstpart">
+        <img src="firs.jpg" alt="Registration illustration">
+      </div>
+      <div class="register">
+        <h2>Sign Up</h2>
+        <form>
+          <label for="sur">First Name</label>
+          <input id="sur" type="text" placeholder="First name" required>
+
+          <label for="last">Last Name</label>
+          <input id="last" type="text" placeholder="Last name" required>
+
+          <label for="dob">Date of Birth</label>
+          <input id="dob" type="date" required>
+
+          <label for="e">Email</label>
+          <input id="e" type="email" placeholder="Email" required>
+
+          <label>Gender</label>
+          <input type="radio" id="male" name="gen" value="Male">Male
+    
+          <input type="radio" id="female" name="gen" value="Female">Female
+         
+
+          <label for="mbn">Mobile Number</label>
+          <input id="mbn" type="tel" placeholder="Mobile number" pattern="[0-9]{10}" required>
+
+          <label for="address"> Full Address</label>
+          <textarea id="address" rows="4" placeholder="Enter your address"></textarea>
+
+          <label class="l">Languages Known</label>
+          <input type="checkbox" id="english" name="languages" value="English">English
+          <input type="checkbox" id="tel" name="languages" value="English">Telugu
+          <input type="checkbox" id="hi" name="languages" value="English">Hindi
+          
+        </form>
+        <div  class="terms"> <input type="checkbox"> i agree to all terms & conditions
+        </div>
+       <div class="but">
+  <button>sign up</button>
+  <button style="background-color: #fff ;color: #202020;">sign in</button>
+</div>
+
+       
+        
+
+      </div>
+    </div>
+  </div>
+</body>
+</html>
